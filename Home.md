@@ -22,6 +22,6 @@ Os diagramas UML foram construidos com o uso do software do Visual Paradigm.
 
 
 # Equipa:
-Rui Miranda - nº 21135
-Fábio Miranda - nº 26003
-Marco Macedo - nº 26874
+Rui Miranda - nº 21135.
+Fábio Miranda - nº 26003.
+Marco Macedo - nº 26874.
