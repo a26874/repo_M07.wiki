@@ -3,7 +3,21 @@ Bem-Vindo à wiki de Serviços de Manutenção!
 
 # Serviços de Manutenção
 
+O objetivo desta wiki, é para provenir documentação acerca do projeto de serviços de manutenção.
+
+O propósito deste projeto é o desenvolvimento de uma solução de software, que se irá focar na atividade de analise de software e design de software. 
+Para uma demonstração, nos vamos usar o sistema de software	implementado para gerir serviços de manutenção
 
 Vai consistir de 7 sprints:
 
 1. Sprint01 - [Visão do projeto](SP01.VisaoProjeto.md)
+2. Sprint02 - [Definição de Negócio](SP02.DefNegocio.md)
+3. Sprint03 - [Requerimentos](SP03.Requerimentos.md)
+4. Sprint04 - [Planeamento do Projeto](SP04.Planeamento.md)
+5. Sprint05 - [Fase de desenvolvimento 01](SP05.FaseDev01.md)
+6. Sprint06 - [Fase de desenvolvimento 02](SP06.FaseDev02.md)
+
+Notas:
+Os diagramas UML foram construidos com o uso do software do Visual Paradigm. 
+
+
