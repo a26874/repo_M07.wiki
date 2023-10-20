@@ -10,7 +10,9 @@ Para uma demonstração, nos vamos usar o sistema de software	implementado para 
 
 
 ![Imagem home](images/Imagem_home.png)
-
+<p align="center">
+  <img width="600" height="338" src="images/Imagem_home.png">
+</p>
 
 Vai consistir de 7 sprints:
 
