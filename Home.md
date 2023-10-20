@@ -9,7 +9,7 @@ O propósito deste projeto é o desenvolvimento de uma solução de software, qu
 Para uma demonstração, nos vamos usar o sistema de software	implementado para gerir serviços de manutenção.
 
 
-(images/Imagem_home.png)
+![Imagem home](images/Imagem_home.png)
 
 
 Vai consistir de 7 sprints:
