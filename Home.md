@@ -6,7 +6,11 @@ Bem-Vindo à wiki de Serviços de Manutenção!
 O objetivo desta wiki, é para provenir documentação acerca do projeto de serviços de manutenção.
 
 O propósito deste projeto é o desenvolvimento de uma solução de software, que se irá focar na atividade de analise de software e design de software. 
-Para uma demonstração, nos vamos usar o sistema de software	implementado para gerir serviços de manutenção
+Para uma demonstração, nos vamos usar o sistema de software	implementado para gerir serviços de manutenção.
+
+
+(images/Imagem_home.png)
+
 
 Vai consistir de 7 sprints:
 
