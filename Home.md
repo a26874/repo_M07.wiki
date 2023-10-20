@@ -17,11 +17,11 @@ Vai consistir de 7 sprints:
 5. Sprint05 - [Fase de desenvolvimento 01](SP05.FaseDev01.md)
 6. Sprint06 - [Fase de desenvolvimento 02](SP06.FaseDev02.md)
 
-# Notas:
+# Notas
 Os diagramas UML foram construidos com o uso do software do Visual Paradigm. 
 
 
-# Equipa:
+# Equipa
 Rui Miranda - nº 21135.
 
 Fábio Miranda - nº 26003.
