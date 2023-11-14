@@ -14,12 +14,12 @@ Para uma demonstração, nos vamos usar o sistema de software	implementado para 
 
 Vai consistir de 7 sprints:
 
-1. Sprint01 - [Visão do projeto](SP01.VisaoProjeto.md)
-2. Sprint02 - [Definição de Negócio](SP02.DefNegocio.md)
-3. Sprint03 - [Requerimentos](SP03.Requerimentos.md)
-4. Sprint04 - [Planeamento do Projeto](SP04.Planeamento.md)
-5. Sprint05 - [Fase de desenvolvimento 01](SP05.FaseDev01.md)
-6. Sprint06 - [Fase de desenvolvimento 02](SP06.FaseDev02.md)
+1. Sprint01 - [Visão do projeto](SP01.VisaoProjeto)
+2. Sprint02 - [Definição de Negócio](SP02.DefNegocio)
+3. Sprint03 - [Requerimentos](SP03.Requerimentos)
+4. Sprint04 - [Planeamento do Projeto](SP04.Planeamento)
+5. Sprint05 - [Fase de desenvolvimento 01](SP05.FaseDev01)
+6. Sprint06 - [Fase de desenvolvimento 02](SP06.FaseDev02)
 
 # Notas
 Os diagramas UML foram construidos com o uso do software do Visual Paradigm. 
