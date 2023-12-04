@@ -1,11 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\images"
   ],
-<<<<<<< HEAD
-  "SelectedNode": "\\images\\CdU1.png",
-=======
-  "SelectedNode": "\\SP03.Requerimentos.md",
->>>>>>> 5ad9e95696fd990ebb594b7248ebe1d7373b11fb
+  "SelectedNode": "\\images\\Mockup_RegServico_UC1.05.png",
   "PreviewInSolutionExplorer": false
 }
