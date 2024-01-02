@@ -20,6 +20,7 @@ Vai consistir de 7 sprints:
 4. Sprint04 - [Planeamento do Projeto](SP04.Planeamento)
 5. Sprint05 - [Fase de desenvolvimento 01](SP05.FaseDev01)
 6. Sprint06 - [Fase de desenvolvimento 02](SP06.FaseDev02)
+7. Sprint07 - [Fase de desenvolvimento 03](SP07.FaseDev03)
 
 # Notas
 Os diagramas UML foram construidos com o uso do software do Visual Paradigm. 
