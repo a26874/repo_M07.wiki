@@ -12,7 +12,7 @@ Para uma demonstração, nos vamos usar o sistema de software	implementado para 
   <img width="600" height="338" src="images/Imagem_home.png">
 </p>
 
-Vai consistir de 7 sprints:
+Vai consistir em 7 sprints:
 
 1. Sprint01 - [Visão do projeto](SP01.VisaoProjeto)
 2. Sprint02 - [Definição de Negócio](SP02.DefNegocio)
@@ -23,7 +23,7 @@ Vai consistir de 7 sprints:
 7. Sprint07 - [Fase de desenvolvimento 03](SP07.FaseDev03)
 
 # Notas
-Os diagramas UML foram construidos com o uso do software do Visual Paradigm. 
+Os diagramas UML foram construidos com o uso do software do Visual Paradigm. O software 
 
 
 # Equipa
