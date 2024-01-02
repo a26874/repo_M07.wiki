@@ -23,7 +23,7 @@ Vai consistir em 7 sprints:
 7. Sprint07 - [Fase de desenvolvimento 03](SP07.FaseDev03)
 
 # Notas
-Os diagramas UML foram construidos com o uso do software do Visual Paradigm. O software 
+Os diagramas UML foram construidos com o uso do software do Visual Paradigm. O software usado para a representação da arquitetura técnica foi o Creately.
 
 
 # Equipa
